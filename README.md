@@ -241,24 +241,24 @@ The raw datasets intentionally contain real-world data quality problems:
 
 ## Business Recommendations
 
-All recommendations are derived from the data analysis:
+These are proposals to test. Since the relationships with churn are weak, their impact should be validated with experiments:
 
-1. **Proactive At-Risk Retention** - Target customers showing early warning signs with dedicated outreach
-2. **Support Quality Improvement** - Address root causes of high ticket volumes to reduce frustration-driven churn
+1. **Proactive At-Risk Retention** - Target customers showing early warning signs with dedicated outreach, starting with those scoring 5 or less in satisfaction
+2. **Support Quality Improvement** - Address root causes of high ticket volumes
 3. **Low-Frequency Engagement** - Re-engage disengaged customers before they leave
-4. **Enhanced Onboarding** - Reduce early-stage churn through guided onboarding programs
+4. **Enhanced Onboarding** - Guided onboarding for new customers
 5. **VIP & Loyalty Programs** - Protect high-value revenue streams with exclusive benefits
 
 ---
 
 ## Key Findings
 
-- **Churn Rate:** ~30% of customers have churned
-- **Satisfaction is the strongest predictor** - Churned customers have significantly lower satisfaction scores
-- **Support tickets correlate with churn** - More tickets indicate unresolved issues driving customers away
-- **New customers are most vulnerable** - Shorter tenure correlates with higher churn risk
-- **Purchase frequency signals engagement** - Disengaged customers are more likely to leave
-- **VIP and Loyal segments generate the most revenue** - Protecting these customers is critical
+- **Churn Rate:** 24.8% of customers have churned (619 of 2,501)
+- **No single variable explains churn** - All correlations with churn are weak (|r| < 0.07)
+- **Satisfaction has the largest correlation, but it is weak** (r = -0.07) - Average score is 7.02 for churned customers and 7.27 for active ones. Churn is 33.5% among customers scoring 5 or less, against 23.7% for the rest
+- **Support tickets show a slight positive relationship** (r = 0.05) - 2.11 tickets on average for churned customers, 1.96 for active ones
+- **Tenure and purchase frequency show no clear relationship** - Their correlations (-0.02 and -0.04) are not statistically significant at the 5% level
+- **VIP and Loyal customers are 19% of the base and 34% of total spend**
 
 ---
 
