@@ -2,6 +2,8 @@
 
 Professional Data Analytics project demonstrating end-to-end customer churn analysis for a digital services company. Built to showcase Data Analyst capabilities through a complete business case study.
 
+![Customer churn dashboard with KPIs and churn by subscription, age, satisfaction and segment](docs/dashboard.png)
+
 ---
 
 ## Business Problem
